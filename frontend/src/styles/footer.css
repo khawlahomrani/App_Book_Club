@@ -1,0 +1,96 @@
+/*.footer {
+  background: #123018;
+  color: white;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 30px 40px;
+  border-radius: 18px 18px 0 0;
+  flex-wrap: wrap;
+}
+
+.footer__item {
+  text-align: center;
+}
+
+.footer__item h4 {
+  margin: 0 0 6px;
+}
+
+.footer__item p {
+  margin: 0;
+  opacity: 0.9;
+}
+
+.footer__controls {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.footer__circle {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: transparent;
+  border: 2px solid rgba(255,255,255,0.4);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-grid;
+  place-items: center;
+}*/
+.footer {
+  background: linear-gradient(135deg, #48abf7, #03518c);
+  color: #fff;
+  padding: 40px 20px;
+  text-align: center;
+  font-family: 'Montserrat', sans-serif;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+  box-shadow: 0 -5px 15px rgba(0,0,0,0.2);
+}
+
+/* Contenu */
+.footer-content h3 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+  font-weight: 800;
+}
+
+.footer-content p {
+  font-size: 1rem;
+  margin: 5px 0;
+  font-weight: 400;
+}
+
+/* Footer bottom */
+.footer-bottom {
+  margin-top: 20px;
+  font-size: 0.9rem;
+  color: rgba(255,255,255,0.8);
+}
+
+/* Hover animation pour les liens éventuels */
+.footer a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer a:hover {
+  color: #ffe;
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-content h3 {
+    font-size: 1.5rem;
+  }
+
+  .footer-content p {
+    font-size: 0.95rem;
+  }
+}

@@ -1,0 +1,149 @@
+.home-dashboard {
+  font-family: 'Montserrat', sans-serif;
+  background-color: #f6f5f7;
+  min-height: 100vh;
+  padding-top: 80px; /* pour header */
+}
+
+.dashboard-main {
+  width: 90%;
+  margin: auto;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.header-buttons button {
+  margin-left: 0.5rem;
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.2s;
+}
+
+.btn.primary {
+  background: #FF416C;
+  color: #fff;
+}
+
+.btn.muted {
+  background: #ddd;
+  color: #333;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+/* Search bar */
+input[type="text"] {
+  width: 100%;
+  padding: 10px 15px;
+  margin-bottom: 1rem;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+/* Liste de livres horizontale */
+.books-grid {
+  display: flex;
+  overflow-x: auto;
+  gap: 1rem;
+  padding-bottom: 1rem;
+}
+
+.books-grid::-webkit-scrollbar {
+  display: none;
+}
+
+/* Cards de livre */
+.book-card {
+  flex: 0 0 auto;
+  width: 200px;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+  transition: transform 0.3s;
+}
+
+.book-card:hover {
+  transform: translateY(-5px);
+}
+
+.book-cover {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+}
+
+.book-info {
+  padding: 10px;
+}
+
+.book-info h3 {
+  margin: 0.3rem 0;
+  font-size: 1rem;
+}
+
+.book-info p {
+  margin: 0.2rem 0;
+  color: #555;
+  font-size: 0.85rem;
+}
+
+.genre {
+  display: inline-block;
+  margin-top: 0.3rem;
+  padding: 2px 8px;
+  background: #FF416C;
+  color: #fff;
+  border-radius: 5px;
+  font-size: 0.7rem;
+}
+
+/* Actions buttons */
+.book-actions {
+  margin-top: 0.5rem;
+  display: flex;
+  justify-content: space-between;
+}
+
+.book-actions button {
+  border: none;
+  border-radius: 10px;
+  padding: 5px 8px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  transition: all 0.2s;
+}
+
+.book-actions button:hover {
+  opacity: 0.8;
+}
+
+.fav.active {
+  color: #FF416C;
+}
+
+.edit {
+  background-color: #ffe082;
+}
+
+.delete {
+  background-color: #ef5350;
+  color: #fff;
+}
+
+/* Favoris section */
+h2 {
+  margin-top: 2rem;
+}

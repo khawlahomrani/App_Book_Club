@@ -1,0 +1,128 @@
+
+/* Reset de base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Navbar générale */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(90deg, #48abf7, #03518c);
+  padding: 15px 30px;
+  font-family: 'Montserrat', sans-serif;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Logo */
+.navbar__logo {
+  color: #fff;
+  font-size: 1.8rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.navbar__logo:hover {
+  transform: scale(1.1);
+}
+
+/* Links */
+.navbar__links {
+  display: flex;
+  gap: 25px;
+}
+
+.navbar__links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.navbar__links a::after {
+  content: '';
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  background: #fff;
+  left: 0;
+  bottom: -5px;
+  transition: width 0.3s ease;
+}
+
+.navbar__links a:hover {
+  color: #ffe;
+}
+
+.navbar__links a:hover::after {
+  width: 100%;
+}
+
+/* Responsive : mobile */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .navbar__links {
+    flex-direction: column;
+    width: 100%;
+    display: none; /* menu fermé par défaut */
+    gap: 15px;
+    margin-top: 10px;
+  }
+
+  .navbar__links.active {
+    display: flex; /* menu ouvert */
+  }
+
+  /* Burger menu */
+  .burger {
+    display: block;
+    cursor: pointer;
+    width: 25px;
+    height: 3px;
+    background-color: #fff;
+    position: relative;
+    transition: all 0.3s ease;
+  }
+
+  .burger::before,
+  .burger::after {
+    content: '';
+    position: absolute;
+    width: 25px;
+    height: 3px;
+    background-color: #fff;
+    transition: all 0.3s ease;
+  }
+
+  .burger::before {
+    transform: translateY(-8px);
+  }
+
+  .burger::after {
+    transform: translateY(8px);
+  }
+
+  .burger.toggle {
+    background: transparent;
+  }
+
+  .burger.toggle::before {
+    transform: rotate(45deg);
+  }
+
+  .burger.toggle::after {
+    transform: rotate(-45deg);
+  }
+}
